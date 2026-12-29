@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="FORMA — студія архітектури та інтер'єрів, яка створює простори для життя."
+    />
+    <title>FORMA — Architektura & Interiors</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Italiana&family=Manrope:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header" id="top">
+      <a class="brand" href="#top" aria-label="FORMA — на головну">
+        <strong>FORMA</strong>
+        <span>INTEIORS</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav" id="main-nav" aria-label="Головна навігація">
+        <a class="active" href="#studio">Студія</a>
+        <a href="#projects">Проєкти</a>
+        <a href="#journal">Журнал</a>
+        <a href="#contact">Контакт</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="studio" aria-label="Представлення студії">
+        <img
+          class="hero-image"
+          src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=88"
+          alt="Світлий сучасний інтер'єр з натуральним каменем і деревом"
+        />
+        <div class="hero-shade"></div>
+        <div class="hero-copy">
+          <p class="eyebrow">Архітектура · Інтер'єр · Меблі</p>
+          <h1>Простори, які<br />відчуваються як <em>home.</em></h1>
+          <p class="hero-description">
+            Ми створюємо інтер'єри навколо того, як ви живете, відчуваєте та відпочиваєте.
+          </p>
+          <a class="text-link" href="#projects">
+            Дивитися проєкти
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <a class="hero-project" href="#projects">
+          <span>Останній проєкт</span>
+          <strong>House on the hill</strong>
+          <b aria-hidden="true">↗</b>
+        </a>
+        <div class="hero-count" aria-label="Слайд 1 з 3">
+          <strong>01</strong>
+          <span></span>
+          <small>03</small>
+        </div>
+      </section>
+
+      <section class="manifest" aria-labelledby="manifest-title">
+        <div class="manifest-side">
+          <p class="eyebrow dark">Наш підхід</p>
+          <h2 id="manifest-title">Створюємо простори<br />для краще <em>завтра.</em></h2>
+          <p>
+            FORMA об'єднує архітектуру, дизайн та ремесло, щоб перетворити звичайне життя
+            на щоденне відчуття гармонії.
+          </p>
+          <a class="text-link dark-link" href="#contact">
+            Дізнатися більше
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <div class="manifest-gallery">
+          <article class="gallery-card gallery-card-main">
+            <img
+              src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=85"
+              alt="Мінімалістична вітальня з панорамним видом"
+            />
+            <div class="card-caption">
+              <span>The Green Apartment</span>
+              <small>Київ, Україна</small>
+            </div>
+          </article>
+          <article class="gallery-card">
+            <img
+              src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=700&q=85"
+              alt="Сучасна кухня в теплих натуральних тонах"
+            />
+            <div class="card-caption">
+              <span>Woodline Balance</span>
+              <small>Львів, Україна</small>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="projects" id="projects" aria-labelledby="projects-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow dark">Обрані проєкти</p>
+            <h2 id="projects-title">Простори з характером</h2>
+          </div>
+          <a class="circle-link" href="#all-projects" aria-label="Переглянути всі проєкти">↗</a>
+        </div>
+
+        <div class="project-grid" id="all-projects">
+          <article class="project project-large">
+            <a href="#contact" class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1200&q=88"
+                alt="Велика вітальня з каміном і високими вікнами"
+              />
+              <span>01</span>
+            </a>
+            <div class="project-meta">
+              <h3>Casa Aurea</h3>
+              <p>Residential · 2025</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <a href="#contact" class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=88"
+                alt="Сучасний приватний будинок серед природного ландшафту"
+              />
+              <span>02</span>
+            </a>
+            <div class="project-meta">
+              <h3>Hill House</h3>
+              <p>Architecture · 2024</p>
+            </div>
+          </article>
+
+          <article class="project">
+            <a href="#contact" class="project-image">
+              <img
+                src="https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=900&q=88"
+                alt="Стильна їдальня з ліпниною та натуральним каменем"
+              />
+              <span>03</span>
+            </a>
+            <div class="project-meta">
+              <h3>Quiet Maison</h3>
+              <p>Interior · 2024</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="quote-section" aria-label="Філософія студії">
+        <p class="eyebrow">Філософія</p>
+        <blockquote>
+          Ми не декоруємо простір.<br />
+          Ми <em>створюємо відчуття</em>, у якому хочеться жити.
+        </blockquote>
+        <p class="quote-number">FORMA / EST. 2018</p>
+      </section>
+
+      <section class="journal" id="journal" aria-labelledby="journal-title">
+        <div class="journal-intro">
+          <p class="eyebrow dark">Журнал</p>
+          <h2 id="journal-title">Ідеї, матеріали<br />та натхнення</h2>
+        </div>
+        <div class="journal-list">
+          <a class="journal-item" href="#contact">
+            <span>Розмови</span>
+            <h3>Як світло змінює форму дому</h3>
+            <time datetime="2025-09-18">18.09.2025</time>
+            <b aria-hidden="true">↗</b>
+          </a>
+          <a class="journal-item" href="#contact">
+            <span>Матеріали</span>
+            <h3>Тепло натурального каменю</h3>
+            <time datetime="2025-08-02">02.08.2025</time>
+            <b aria-hidden="true">↗</b>
+          </a>
+          <a class="journal-item" href="#contact">
+            <span>Проєкти</span>
+            <h3>Гармонія порядку й емоцій</h3>
+            <time datetime="2025-06-21">21.06.2025</time>
+            <b aria-hidden="true">↗</b>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="contact">
+      <div class="footer-main">
+        <p class="eyebrow">Створимо разом</p>
+        <h2>Маєте простір,<br />який треба <em>розказати?</em></h2>
+        <div class="footer-contacts">
+          <a class="footer-contact" href="mailto:hello@forma.ua">hello@forma.ua <span>↗</span></a>
+          <a class="footer-contact" href="tel:+380960902065">+380 96 090 20 65 <span>↗</span></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <a class="brand footer-brand" href="#top">
+          <strong>FORMA</strong>
+          <span>INTEIORS</span>
+        </a>
+        <p>Київ · Львів · Вся Україна</p>
+        <div class="social">
+          <a href="#top">Instagram</a>
+          <a href="#top">Pinterest</a>
+          <a href="#top">TikTok</a>
+        </div>
+        <p>© 2026 FORMA</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
